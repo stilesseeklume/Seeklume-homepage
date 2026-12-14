@@ -14,6 +14,12 @@ export const siteContent = {
       href: "https://englishteaching.seeklume.work/",
     },
     {
+      title: "单词卡",
+      subtitle: "Word Cards · Cambridge",
+      cta: "打开单词卡",
+      href: "/cards/",
+    },
+    {
       title: "考场安排",
       subtitle: "Exam Seating Tool",
       cta: "打开小工具",
