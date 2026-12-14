@@ -17,7 +17,7 @@ export const siteContent = {
       title: "单词卡",
       subtitle: "Word Cards · Cambridge",
       cta: "打开单词卡",
-      href: "/cards/",
+      href: "https://seeklume.work/cards/",
     },
     {
       title: "考场安排",
